@@ -18,7 +18,7 @@ Which categories, countries and discount levels drive sales and profit?
 - Orders with a 25% discount lost money overall.
 
 ## Dashboard
-![Sales Performance Dashboard](images/dashboard.png)
+![Sales Performance Dashboard](dashboard.png)
 
 ## Still improving
 - Show margin % in the discount chart.
