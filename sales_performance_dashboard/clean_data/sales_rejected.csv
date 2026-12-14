@@ -1,0 +1,345 @@
+order_id,order_date,customer_id,product_id,quantity,discount,total_sale,discount_missing,is_return,reject_reason
+ORD-011500,2024-06-28,,P0273,8.0,0.0,177.12,False,False,missing customer_id
+ORD-014868,,C0681,P0003,2.0,0.15,176.56,False,False,missing order_date
+ORD-002627,2022-10-30,C0794,P8581,2.0,0.0,525.0,False,False,product_id not in products
+ORD-005932,,C0119,P0103,2.0,0.0,8.52,False,False,missing order_date
+ORD-009605,2024-03-15,C9032,P0303,1.0,0.2,89.04,False,False,customer_id not in customers
+ORD-000358,2022-02-13,C0125,P8300,1.0,0.0,8.78,False,False,product_id not in products
+ORD-000709,2022-03-23,C0647,P0120,100.0,0.1,773.03,False,False,quantity outlier (>50)
+ORD-004392,2023-03-16,C9959,P0343,1.0,0.05,140.98,False,False,customer_id not in customers
+ORD-013930,2024-11-21,C0824,P0170,,0.0,9.6,False,False,missing quantity
+ORD-014469,2024-12-12,C0402,P0254,,0.1,750.84,False,False,missing quantity
+ORD-005793,2023-07-01,C0891,P0473,,0.0,145.16,False,False,missing quantity
+ORD-011387,2024-06-20,C0372,P0368,0.0,0.25,70.65,False,False,zero quantity
+ORD-012513,2024-09-01,C9438,P0228,3.0,0.0,211.8,False,False,customer_id not in customers
+ORD-007637,,C0600,P0033,2.0,0.25,163.22,False,False,missing order_date
+ORD-009020,2024-02-12,C0627,P0456,,0.0,316.14,False,False,missing quantity
+ORD-001324,2022-05-29,C0745,P8042,4.0,0.25,1950.21,False,False,product_id not in products
+ORD-010890,,C0013,P0458,6.0,0.0,39.96,False,False,missing order_date
+ORD-010491,2024-04-26,C0082,P0296,,0.0,28.44,False,False,missing quantity
+ORD-001548,,C0245,P0091,3.0,0.1,458.32,False,False,missing order_date
+ORD-005220,2023-05-12,C0928,P0060,,0.1,24.84,False,False,missing quantity
+ORD-000928,,C0025,P0058,7.0,0.05,52.34,False,False,missing order_date
+ORD-004266,2023-03-06,C0493,P8387,1.0,0.0,6.32,False,False,product_id not in products
+ORD-007551,2023-11-19,,P0396,4.0,0.0,981.48,False,False,missing customer_id
+ORD-003059,2022-12-02,C0940,P8177,12.0,0.05,512.89,False,False,product_id not in products
+ORD-012319,2024-08-19,C9172,P0268,3.0,0.0,619.89,False,False,customer_id not in customers
+ORD-012558,2024-09-04,C9370,P0065,3.0,0.0,4427.82,False,False,customer_id not in customers
+ORD-005415,2023-05-29,,P0241,,0.0,589.35,False,False,missing customer_id
+ORD-009346,2024-03-01,C0512,P0353,0.0,0.0,38.9,False,False,zero quantity
+ORD-005386,2023-05-26,,P0202,1.0,0.0,406.93,False,False,missing customer_id
+ORD-013824,2024-11-16,C0939,P0353,,0.0,31.12,False,False,missing quantity
+ORD-013766,,C0645,P0119,9.0,0.0,237.15,False,False,missing order_date
+ORD-014019,2024-11-24,C9397,P0263,11.0,0.1,88.31,False,False,customer_id not in customers
+ORD-003843,2023-02-01,C9475,P0046,2.0,0.0,11.82,False,False,customer_id not in customers
+ORD-011811,2024-07-18,C9213,P0357,4.0,0.0,577.72,False,False,customer_id not in customers
+ORD-006189,2023-08-05,C0048,P0359,0.0,0.0,89.64,False,False,zero quantity
+ORD-011511,2024-06-29,C9506,P0069,5.0,0.25,427.28,False,False,customer_id not in customers
+ORD-004833,2023-04-14,C9937,P0285,999.0,0.2,784.94,False,False,customer_id not in customers
+ORD-001115,2022-05-02,C0808,P8478,7.0,0.0,61.39,False,False,product_id not in products
+ORD-009050,,C0286,P0188,4.0,0.0,221.6,False,False,missing order_date
+ORD-000016,,C0706,P0356,2.0,0.05,1066.07,False,False,missing order_date
+ORD-009503,2024-03-09,C9888,P0099,5.0,0.0,476.15,False,False,customer_id not in customers
+ORD-012085,2024-08-03,C9224,P0041,4.0,0.05,1356.3,False,False,customer_id not in customers
+ORD-005528,2023-06-07,,P0192,6.0,0.15,35.19,False,False,missing customer_id
+ORD-000512,2022-03-04,,P0061,2.0,0.05,1458.5,False,False,missing customer_id
+ORD-004238,2023-03-04,C0074,P0168,0.0,0.05,1837.91,False,False,zero quantity
+ORD-006694,,C0001,P0213,2.0,0.0,72.04,False,False,missing order_date
+ORD-003972,,C0249,P0027,4.0,0.0,621.68,False,False,missing order_date
+ORD-007766,2023-11-29,C9488,P0298,2.0,0.15,466.79,False,False,customer_id not in customers
+ORD-007518,2023-11-18,C0113,P0426,0.0,0.25,57.92,False,False,zero quantity
+ORD-011072,,C9182,P0341,4.0,0.0,266.6,False,False,missing order_date
+ORD-009843,,C0952,P0254,3.0,0.0,834.27,False,False,missing order_date
+ORD-012450,,C0204,P0353,12.0,0.1,42.01,False,False,missing order_date
+ORD-005655,2023-06-19,C9184,P0451,2.0,0.1,457.67,False,False,customer_id not in customers
+ORD-013593,2024-11-07,C0367,P0432,,0.0,570.76,False,False,missing quantity
+ORD-000876,2022-04-07,C0608,P8815,1.0,0.15,98.97,False,False,product_id not in products
+ORD-012746,,C0233,P0148,3.0,0.0,874.98,False,False,missing order_date
+ORD-007915,,C0226,P0399,7.0,0.05,35.24,False,False,missing order_date
+ORD-005441,2023-05-31,C9770,P0378,4.0,0.2,3903.23,False,False,customer_id not in customers
+ORD-014763,2024-12-25,C9176,P0169,3.0,0.25,237.87,False,False,customer_id not in customers
+ORD-013067,2024-10-08,C9210,P0208,8.0,0.05,70.76,False,False,customer_id not in customers
+ORD-003681,2023-01-19,C0396,P0401,,0.0,627.2,False,False,missing quantity
+ORD-014433,2024-12-11,C9879,P0288,2.0,0.0,330.62,False,False,customer_id not in customers
+ORD-000751,2022-03-27,C9484,P0201,4.0,0.0,518.92,False,False,customer_id not in customers
+ORD-007188,,C0393,P0441,4.0,0.05,58.56,False,False,missing order_date
+ORD-010410,2024-04-23,C9828,P0459,2.0,0.15,151.2,False,False,customer_id not in customers
+ORD-001956,,C0890,P0038,2.0,0.1,108.2,False,False,missing order_date
+ORD-000820,2022-04-02,C9204,P0380,2.0,0.15,1020.27,False,False,customer_id not in customers
+ORD-000319,2022-02-09,C9088,P0049,2.0,0.0,81.94,False,False,customer_id not in customers
+ORD-010414,,C0104,P0437,2.0,0.0,168.7,False,False,missing order_date
+ORD-014544,2024-12-16,C9284,P0403,4.0,0.05,521.55,False,False,customer_id not in customers
+ORD-005262,2023-05-15,C9273,P0154,4.0,0.05,92.26,False,False,customer_id not in customers
+ORD-014729,2024-12-24,C9838,P0256,5.0,0.0,731.0,False,False,customer_id not in customers
+ORD-006734,,C0261,P0033,3.0,0.05,310.11,False,False,missing order_date
+ORD-009672,2024-03-18,C9119,P0312,3.0,0.15,1451.59,False,False,customer_id not in customers
+ORD-001433,2022-06-12,C9845,P0399,9.0,0.0,47.7,False,False,customer_id not in customers
+ORD-006276,2023-08-12,C9578,P0226,3.0,0.1,579.72,False,False,customer_id not in customers
+ORD-009768,,C0063,P0033,2.0,0.05,206.74,False,False,missing order_date
+ORD-004074,2023-02-21,C9046,P0486,6.0,0.1,63.34,False,False,customer_id not in customers
+ORD-009379,2024-03-03,C9658,P0013,1.0,0.05,1488.37,False,False,customer_id not in customers
+ORD-012347,2024-08-21,C9299,P0101,1.0,0.25,109.51,False,False,customer_id not in customers
+ORD-013946,2024-11-21,C9811,P0192,12.0,0.0,82.8,False,False,customer_id not in customers
+ORD-006400,2023-08-21,C9092,P0412,3.0,0.2,789.12,False,False,customer_id not in customers
+ORD-013746,2024-11-13,C9348,P0164,1.0,0.0,55.56,False,False,customer_id not in customers
+ORD-011617,,C0149,P0117,1.0,0.0,353.81,False,False,missing order_date
+ORD-003131,2022-12-07,,P0108,4.0,0.25,119.4,False,False,missing customer_id
+ORD-012187,,C0616,P0045,2.0,0.0,23.06,False,False,missing order_date
+ORD-008982,,C0094,P0147,1.0,0.05,270.18,False,False,missing order_date
+ORD-000501,2022-03-03,C0900,P0268,0.0,0.0,619.89,False,False,zero quantity
+ORD-001114,2022-05-02,C0217,P0416,0.0,0.0,278.1,False,False,zero quantity
+ORD-008440,2024-01-05,C0569,P8230,2.0,0.05,206.74,False,False,product_id not in products
+ORD-011296,2024-06-14,C0467,P0287,,0.0,228.18,False,False,missing quantity
+ORD-001585,2022-06-30,,P0191,9.0,0.0,111.15,False,False,missing customer_id
+ORD-013205,2024-10-16,,P0257,7.0,0.0,44.24,False,False,missing customer_id
+ORD-002782,2022-11-11,C0981,P8862,4.0,0.0,757.88,False,False,product_id not in products
+ORD-012848,2024-09-23,,P0101,3.0,0.0,438.03,False,False,missing customer_id
+ORD-000907,2022-04-10,C9012,P0159,1.0,0.1,544.64,False,False,customer_id not in customers
+ORD-013337,2024-10-24,C0555,P8261,2.0,0.0,695.12,False,False,product_id not in products
+ORD-012054,2024-08-01,C9294,P0296,2.0,0.0,18.96,False,False,customer_id not in customers
+ORD-010118,2024-04-08,C0812,P0125,500.0,0.0,50.68,False,False,quantity outlier (>50)
+ORD-008154,,C0342,P0091,2.0,0.05,322.52,False,False,missing order_date
+ORD-008702,2024-01-21,C0453,P0325,,0.1,1609.96,False,False,missing quantity
+ORD-005806,2023-07-02,C0770,P0423,0.0,0.2,218.92,False,False,zero quantity
+ORD-014082,2024-11-28,C0595,P8398,3.0,0.0,2927.67,False,False,product_id not in products
+ORD-001424,,C0865,P0342,1.0,0.15,73.3,False,False,missing order_date
+ORD-012634,2024-09-09,C9432,P0159,2.0,0.0,1210.32,False,False,customer_id not in customers
+ORD-007077,2023-10-20,C0110,P8140,5.0,0.15,40.29,False,False,product_id not in products
+ORD-014721,2024-12-23,C0225,P0223,0.0,0.15,859.96,False,False,zero quantity
+ORD-005641,2023-06-18,C9095,P0228,4.0,0.05,268.28,False,False,customer_id not in customers
+ORD-009641,,C0420,P0159,4.0,0.15,2057.54,False,False,missing order_date
+ORD-006062,2023-07-23,C9790,P0047,2.0,0.1,194.29,False,False,customer_id not in customers
+ORD-002464,2022-10-11,C9275,P0386,5.0,0.0,620.0,False,False,customer_id not in customers
+ORD-005716,2023-06-24,C9915,P0222,5.0,0.0,1181.05,False,False,customer_id not in customers
+ORD-010428,2024-04-23,C0829,P8586,4.0,0.15,1642.2,False,False,product_id not in products
+ORD-005679,2023-06-20,C0303,P0425,0.0,0.0,891.54,False,False,zero quantity
+ORD-005397,2023-05-27,C9921,P0117,3.0,0.0,1061.43,False,False,customer_id not in customers
+ORD-008064,,C0497,P0214,1.0,0.0,327.31,False,False,missing order_date
+ORD-011321,2024-06-16,,P0154,5.0,0.05,115.33,False,False,missing customer_id
+ORD-000487,2022-03-02,C9709,P0010,3.0,0.1,1456.03,False,False,customer_id not in customers
+ORD-012006,2024-07-29,,P0302,9.0,0.0,115.92,False,False,missing customer_id
+ORD-013528,2024-11-04,C0664,P8548,1.0,0.0,1424.94,True,False,product_id not in products
+ORD-005704,2023-06-23,C0378,P8895,1.0,0.15,247.91,False,False,product_id not in products
+ORD-005258,2023-05-15,C9420,P0236,3.0,0.0,84.69,False,False,customer_id not in customers
+ORD-009944,2024-03-30,C0707,P8012,1.0,0.2,199.22,False,False,product_id not in products
+ORD-010126,2024-04-08,C0490,P0353,0.0,0.05,25.87,False,False,zero quantity
+ORD-002578,2022-10-24,C9201,P0229,10.0,0.05,22.8,False,False,customer_id not in customers
+ORD-010424,2024-04-23,C9150,P0251,5.0,0.0,53.25,False,False,customer_id not in customers
+ORD-003062,2022-12-02,C9618,P0263,1.0,0.05,8.47,False,False,customer_id not in customers
+ORD-000890,2022-04-08,C0635,P0337,,0.1,233.06,False,False,missing quantity
+ORD-012446,2024-08-27,C9202,P0136,4.0,0.0,1726.0,False,False,customer_id not in customers
+ORD-007882,2023-12-05,C0748,P8459,2.0,0.15,109.31,False,False,product_id not in products
+ORD-006493,2023-08-27,C9714,P0177,11.0,0.05,534.1,False,False,customer_id not in customers
+ORD-014663,2024-12-20,C9306,P0148,2.0,0.0,583.32,False,False,customer_id not in customers
+ORD-014144,,C0705,P0148,1.0,0.0,291.66,False,False,missing order_date
+ORD-009377,,C0655,P8704,6.0,0.05,36.02,False,False,missing order_date
+ORD-001039,2022-04-24,C0325,P0006,0.0,0.2,78.38,False,False,zero quantity
+ORD-000021,2022-01-03,C9940,P0401,4.0,0.05,595.84,False,False,customer_id not in customers
+ORD-008749,2024-01-25,,P0125,10.0,0.25,54.3,False,False,missing customer_id
+ORD-014351,2024-12-08,C9878,P0247,3.0,0.0,649.17,False,False,customer_id not in customers
+ORD-010565,2024-04-30,C9306,P0472,4.0,0.1,445.07,False,False,customer_id not in customers
+ORD-001439,2022-06-13,C9988,P0045,10.0,0.15,98.0,False,False,customer_id not in customers
+ORD-003458,2022-12-31,C9193,P0412,4.0,0.15,1117.92,False,False,customer_id not in customers
+ORD-000941,2022-04-13,C0785,P0221,0.0,0.0,1526.52,False,False,zero quantity
+ORD-001401,2022-06-09,C0149,P0259,,0.05,46.63,False,False,missing quantity
+ORD-014719,2024-12-23,C0626,P0177,0.0,0.15,390.99,False,False,zero quantity
+ORD-007890,2023-12-05,,P0225,3.0,0.2,478.34,False,False,missing customer_id
+ORD-004229,,C0279,P0005,2.0,0.1,162.58,False,False,missing order_date
+ORD-006099,2023-07-27,,P0072,11.0,0.15,93.97,False,False,missing customer_id
+ORD-009407,2024-03-04,C9187,P0236,2.0,0.1,50.81,False,False,customer_id not in customers
+ORD-002927,2022-11-22,C9277,P0196,6.0,0.2,607.3,False,False,customer_id not in customers
+ORD-006766,2023-09-21,C0011,P0097,0.0,0.05,3823.29,False,False,zero quantity
+ORD-014445,2024-12-11,C9224,P8779,2.0,0.0,24.14,False,False,customer_id not in customers
+ORD-008664,2024-01-19,,P0407,3.0,0.05,957.09,False,False,missing customer_id
+ORD-009253,2024-02-25,C9961,P0361,4.0,0.0,49.04,False,False,customer_id not in customers
+ORD-008774,2024-01-27,C0540,P0459,,0.2,213.46,False,False,missing quantity
+ORD-014674,,C0156,P0114,1.0,0.0,,False,False,missing order_date
+ORD-005612,2023-06-14,,P0027,2.0,0.0,310.84,False,False,missing customer_id
+ORD-003281,2022-12-19,C0132,P8202,3.0,0.05,28.27,False,False,product_id not in products
+ORD-004033,2023-02-17,,P0119,11.0,0.0,289.85,False,False,missing customer_id
+ORD-010201,2024-04-12,C9674,P0469,3.0,0.1,517.54,False,False,customer_id not in customers
+ORD-002252,2022-09-19,C0793,P0227,,0.0,169.44,False,False,missing quantity
+ORD-011214,2024-06-09,C0579,P0234,0.0,0.25,198.86,False,False,zero quantity
+ORD-001565,,C0815,P0326,4.0,0.05,87.48,False,False,missing order_date
+ORD-004710,2023-04-06,,P0159,2.0,0.0,1210.32,False,False,missing customer_id
+ORD-005545,2023-06-08,C0426,P0360,0.0,0.15,2602.3,False,False,zero quantity
+ORD-005729,2023-06-25,C9866,P0098,3.0,0.05,60.39,False,False,customer_id not in customers
+ORD-002203,2022-09-13,C9315,P0247,3.0,0.05,616.71,False,False,customer_id not in customers
+ORD-013666,2024-11-10,C9357,P0246,3.0,0.0,432.6,False,False,customer_id not in customers
+ORD-012794,,C0182,P0275,3.0,0.05,30.84,False,False,missing order_date
+ORD-006118,2023-07-29,C9787,P0225,1.0,0.2,159.45,False,False,customer_id not in customers
+ORD-011767,,C0915,P0021,1.0,0.05,95.8,False,False,missing order_date
+ORD-003626,2023-01-15,C9836,P0340,11.0,0.0,53.13,False,False,customer_id not in customers
+ORD-014696,2024-12-22,C9907,P0459,4.0,0.1,320.18,False,False,customer_id not in customers
+ORD-004327,2023-03-11,C0409,P8763,2.0,0.05,521.7,False,False,product_id not in products
+ORD-000403,2022-02-18,C9289,P0269,4.0,0.0,96.36,False,False,customer_id not in customers
+ORD-011180,2024-06-07,C0471,P8980,7.0,0.05,39.63,False,False,product_id not in products
+ORD-003816,2023-01-30,C0469,P0103,,0.05,44.52,False,False,missing quantity
+ORD-003633,2023-01-16,C0676,P8799,2.0,0.15,23.68,False,False,product_id not in products
+ORD-000251,2022-01-30,C9630,P0163,4.0,0.2,746.69,False,False,customer_id not in customers
+ORD-014854,,C0422,P0278,1.0,0.15,450.96,False,False,missing order_date
+ORD-014496,2024-12-13,C0019,P0127,0.0,0.0,96.55,False,False,zero quantity
+ORD-010456,2024-04-25,C9766,P0221,3.0,0.0,1526.52,False,False,customer_id not in customers
+ORD-013136,2024-10-12,C9398,P0019,2.0,0.05,1500.2,False,False,customer_id not in customers
+ORD-003384,2022-12-26,C0903,P0318,0.0,0.0,57.98,False,False,zero quantity
+ORD-009273,,C0149,P0432,2.0,0.0,1141.52,False,False,missing order_date
+ORD-000740,2022-03-26,C0036,P0203,100.0,0.0,3403.52,False,False,quantity outlier (>50)
+ORD-013140,2024-10-12,C0325,P8668,2.0,0.0,1150.84,False,False,product_id not in products
+ORD-000547,2022-03-06,C9293,P0186,1.0,0.05,727.02,False,False,customer_id not in customers
+ORD-007436,2023-11-13,C9435,P0181,6.0,0.05,249.32,False,False,customer_id not in customers
+ORD-013698,2024-11-11,C0813,P0125,0.0,0.0,72.4,False,False,zero quantity
+ORD-009896,2024-03-27,C0375,P8064,1.0,0.15,83.05,False,False,product_id not in products
+ORD-003606,2023-01-14,C9335,P0170,1.0,0.0,1.92,False,False,customer_id not in customers
+ORD-008275,2023-12-26,C9470,P0300,4.0,0.0,2364.92,False,False,customer_id not in customers
+ORD-009877,2024-03-26,C0053,P0202,0.0,0.25,305.2,False,False,zero quantity
+ORD-009986,2024-04-01,C0064,P8169,3.0,0.1,394.74,False,False,product_id not in products
+ORD-009674,2024-03-18,C0324,P0212,100.0,0.05,39.31,False,False,quantity outlier (>50)
+ORD-009256,2024-02-25,,P0235,3.0,0.1,1184.0,False,False,missing customer_id
+ORD-000379,2022-02-16,,P0186,1.0,0.0,765.28,False,False,missing customer_id
+ORD-008303,,C0844,P0426,4.0,0.2,82.37,False,False,missing order_date
+ORD-014442,2024-12-11,C0285,P0025,,0.0,98.94,False,False,missing quantity
+ORD-007210,2023-11-01,C0750,P0129,,0.0,167.79,False,False,missing quantity
+ORD-003730,2023-01-23,C0754,P0102,,0.1,27.97,False,False,missing quantity
+ORD-011899,2024-07-23,C0509,P0345,0.0,0.0,48.2,False,False,zero quantity
+ORD-010317,2024-04-18,C9353,P0371,3.0,0.15,626.31,False,False,customer_id not in customers
+ORD-014032,2024-11-25,C0428,P8843,2.0,0.1,1316.05,False,False,product_id not in products
+ORD-003495,2023-01-04,C9855,P0125,7.0,0.0,50.68,False,False,customer_id not in customers
+ORD-003716,2023-01-22,,P0426,1.0,0.15,21.88,False,False,missing customer_id
+ORD-005276,2023-05-16,C9079,P0216,5.0,0.0,1024.55,True,False,customer_id not in customers
+ORD-004387,2023-03-15,C0765,P0225,0.0,0.2,637.79,False,False,zero quantity
+ORD-009250,2024-02-25,C9101,P0088,4.0,0.0,29.32,False,False,customer_id not in customers
+ORD-012519,2024-09-01,,P0236,4.0,0.0,112.92,False,False,missing customer_id
+ORD-012424,,C0249,P0091,5.0,0.05,806.31,False,False,missing order_date
+ORD-007775,2023-11-29,C9102,P0296,11.0,0.05,99.07,False,False,customer_id not in customers
+ORD-010733,2024-05-10,C0180,P8572,5.0,0.05,1561.8,False,False,product_id not in products
+ORD-011689,2024-07-10,C9257,P0242,1.0,0.2,152.41,False,False,customer_id not in customers
+ORD-005198,2023-05-10,C0306,P0048,,0.05,32.07,False,False,missing quantity
+ORD-011600,2024-07-05,C0286,P0371,,0.0,491.22,False,False,missing quantity
+ORD-009378,2024-03-03,C9042,P0148,1.0,0.0,291.66,False,False,customer_id not in customers
+ORD-006637,2023-09-08,C0310,P0273,0.0,0.0,110.7,False,False,zero quantity
+ORD-006554,2023-09-02,C9282,P0184,11.0,0.1,131.47,False,False,customer_id not in customers
+ORD-013626,,C0094,P0020,12.0,0.0,225.12,False,False,missing order_date
+ORD-010134,2024-04-09,C9265,P0228,3.0,0.0,211.8,False,False,customer_id not in customers
+ORD-000628,2022-03-16,C0379,P8444,3.0,0.0,,False,False,product_id not in products
+ORD-011601,2024-07-05,C0786,P0202,,0.15,345.89,False,False,missing quantity
+ORD-010099,,C0663,P0086,10.0,0.05,17.39,False,False,missing order_date
+ORD-001505,,C0589,P0148,1.0,0.15,247.91,False,False,missing order_date
+ORD-001757,,C0726,P0353,8.0,0.0,31.12,False,False,missing order_date
+ORD-010787,2024-05-13,C0280,P8378,1.0,0.1,592.52,False,False,product_id not in products
+ORD-003104,2022-12-05,C0212,P8272,10.0,0.05,60.04,False,False,product_id not in products
+ORD-011901,2024-07-24,C9523,P0296,3.0,0.1,25.6,False,False,customer_id not in customers
+ORD-013177,,C0967,P0177,5.0,0.05,242.77,False,False,missing order_date
+ORD-008282,2023-12-27,C0345,P8428,10.0,0.1,83.79,False,False,product_id not in products
+ORD-007087,2023-10-21,C9901,P0460,3.0,0.1,255.93,False,False,customer_id not in customers
+ORD-007877,,C0729,P0167,8.0,0.15,123.08,False,False,missing order_date
+ORD-005661,2023-06-19,C0050,P0469,0.0,0.1,172.51,False,False,zero quantity
+ORD-004461,,C0671,P0407,2.0,0.0,671.64,False,False,missing order_date
+ORD-011680,2024-07-10,C9117,P0426,1.0,0.05,24.45,False,False,customer_id not in customers
+ORD-003793,2023-01-27,C0639,P8003,2.0,0.1,50.81,False,False,product_id not in products
+ORD-014865,2024-12-29,C0679,P0027,0.0,0.0,621.68,False,False,zero quantity
+ORD-007082,2023-10-20,C9535,P0075,3.0,0.2,300.82,False,False,customer_id not in customers
+ORD-002102,2022-09-02,C9228,P0424,1.0,0.0,432.12,False,False,customer_id not in customers
+ORD-011921,2024-07-25,C0075,P0225,,0.0,597.93,False,False,missing quantity
+ORD-010831,2024-05-15,C0379,P8011,1.0,0.25,186.77,False,False,product_id not in products
+ORD-003278,2022-12-18,C0978,P0101,999.0,0.15,372.33,False,False,quantity outlier (>50)
+ORD-004987,,C0953,P0082,1.0,0.05,125.21,False,False,missing order_date
+ORD-013035,2024-10-06,C0178,P0231,0.0,0.2,264.68,False,False,zero quantity
+ORD-008346,2023-12-30,,P0274,4.0,0.0,1257.72,False,False,missing customer_id
+ORD-011731,2024-07-13,C9877,P0086,11.0,0.25,15.1,False,False,customer_id not in customers
+ORD-004370,2023-03-14,C9455,P0113,3.0,0.0,1127.58,False,False,customer_id not in customers
+ORD-004215,2023-03-03,C9638,P0221,1.0,0.2,407.07,False,False,customer_id not in customers
+ORD-003254,,C0907,P0101,2.0,0.15,248.22,False,False,missing order_date
+ORD-004889,2023-04-18,C9273,P0257,9.0,0.05,54.04,False,False,customer_id not in customers
+ORD-003427,2022-12-29,C0705,P0399,0.0,0.05,15.1,False,False,zero quantity
+ORD-013913,2024-11-20,C0454,P8528,1.0,0.05,48.44,False,False,product_id not in products
+ORD-006964,2023-10-09,C9430,P0296,1.0,0.1,8.53,False,False,customer_id not in customers
+ORD-003163,,C0019,P0099,5.0,0.0,476.15,False,False,missing order_date
+ORD-003808,2023-01-29,C0498,P0188,0.0,0.0,221.6,False,False,zero quantity
+ORD-002012,2022-08-21,C9689,P0403,3.0,0.2,329.4,False,False,customer_id not in customers
+ORD-000387,2022-02-16,C9455,P0249,2.0,0.0,146.38,False,False,customer_id not in customers
+ORD-013301,2024-10-22,C9732,P0191,8.0,0.0,98.8,False,False,customer_id not in customers
+ORD-005003,2023-04-25,C0505,P8513,4.0,0.0,2083.92,False,False,product_id not in products
+ORD-001349,2022-06-02,C0907,P8287,3.0,0.05,699.3,False,False,product_id not in products
+ORD-006817,2023-09-25,C0965,P8723,3.0,0.2,2878.03,False,False,product_id not in products
+ORD-010560,2024-04-30,C0658,P0147,0.0,0.0,284.4,False,False,zero quantity
+ORD-014395,2024-12-09,C9445,P0225,2.0,0.0,398.62,False,False,customer_id not in customers
+ORD-006702,2023-09-16,C9674,P0244,1.0,0.15,528.67,False,False,customer_id not in customers
+ORD-009173,,C0015,P0391,2.0,0.05,681.09,False,False,missing order_date
+ORD-005249,2023-05-14,C0249,P0086,,0.1,11.53,False,False,missing quantity
+ORD-013334,2024-10-24,C9805,P0169,6.0,0.15,539.17,False,False,customer_id not in customers
+ORD-011736,2024-07-14,,P0441,1.0,0.1,13.87,False,False,missing customer_id
+ORD-010596,2024-05-01,C0937,P0091,,0.05,645.05,False,False,missing quantity
+ORD-014188,2024-12-01,,P0400,5.0,0.15,265.67,False,False,missing customer_id
+ORD-003472,2023-01-01,C9020,P0299,2.0,0.1,207.83,False,False,customer_id not in customers
+ORD-002011,2022-08-21,C0898,P0170,,0.0,17.28,False,False,missing quantity
+ORD-013487,2024-11-02,C9809,P0172,5.0,0.1,501.8,False,False,customer_id not in customers
+ORD-009597,,C0907,P0045,4.0,0.0,46.12,False,False,missing order_date
+ORD-001125,2022-05-03,C0616,P8343,2.0,0.0,1078.54,False,False,product_id not in products
+ORD-001779,2022-07-22,C0375,P0002,0.0,0.2,966.72,False,False,zero quantity
+ORD-006580,2023-09-03,C0958,P0067,0.0,0.15,1170.48,False,False,zero quantity
+ORD-011890,2024-07-23,C0451,P0225,0.0,0.1,358.76,False,False,zero quantity
+ORD-003840,2023-02-01,C0836,P0043,0.0,0.0,286.53,False,False,zero quantity
+ORD-000393,,C0823,P0234,3.0,0.0,265.14,False,False,missing order_date
+ORD-005449,2023-05-31,C0232,P0216,,0.1,737.68,False,False,missing quantity
+ORD-010323,2024-04-19,C9573,P0231,3.0,0.2,794.04,False,False,customer_id not in customers
+ORD-014897,2024-12-30,C9563,P0257,11.0,0.1,625.7,False,False,customer_id not in customers
+ORD-001805,2022-07-27,,P0210,5.0,0.0,591.3,False,False,missing customer_id
+ORD-006765,2023-09-21,C9729,P0375,3.0,0.1,95.34,False,False,customer_id not in customers
+ORD-009383,2024-03-03,C0961,P0103,,0.2,30.67,False,False,missing quantity
+ORD-004816,2023-04-13,C0265,P8791,3.0,0.0,2927.67,False,False,product_id not in products
+ORD-009885,2024-03-26,C0087,P0277,0.0,0.0,517.98,False,False,zero quantity
+ORD-014621,2024-12-19,,P0253,4.0,0.05,193.76,False,False,missing customer_id
+ORD-012282,,C0755,P0108,3.0,0.05,113.43,False,False,missing order_date
+ORD-007233,2023-11-02,C9172,P0310,1.0,0.1,4.23,False,False,customer_id not in customers
+ORD-008134,2023-12-20,C0092,P0124,999.0,0.1,286.2,False,False,quantity outlier (>50)
+ORD-000987,,C0894,P0102,7.0,0.2,58.02,False,False,missing order_date
+ORD-006117,2023-07-29,C0098,P0290,999.0,0.2,213.37,False,False,quantity outlier (>50)
+ORD-011971,,C0901,P0407,0.0,0.2,1074.62,False,False,missing order_date
+ORD-006431,2023-08-23,C9113,P0038,1.0,0.15,51.09,False,False,customer_id not in customers
+ORD-012589,2024-09-06,C0602,P0182,999.0,0.1,1083.27,False,False,quantity outlier (>50)
+ORD-012198,2024-08-12,C9438,P0223,4.0,0.25,758.79,False,False,customer_id not in customers
+ORD-012237,2024-08-14,C0156,P8583,1.0,0.05,110.62,False,False,product_id not in products
+ORD-010641,2024-05-04,,P0459,1.0,0.05,84.49,False,False,missing customer_id
+ORD-006645,2023-09-09,C9973,P0126,1.0,0.1,252.93,False,False,customer_id not in customers
+ORD-004180,2023-03-01,C0903,P8751,11.0,0.15,158.11,False,False,product_id not in products
+ORD-010178,,C0327,P0269,2.0,0.15,40.95,False,False,missing order_date
+ORD-002809,2022-11-13,C0478,P0269,,0.25,54.2,False,False,missing quantity
+ORD-001313,2022-05-28,C9481,P0163,3.0,0.15,595.02,False,False,customer_id not in customers
+ORD-007288,,C0295,P0326,5.0,0.0,115.1,False,False,missing order_date
+ORD-001166,,C0662,P0239,5.0,0.15,198.77,False,False,missing order_date
+ORD-003512,2023-01-06,C0638,P0086,,0.0,1.83,False,False,missing quantity
+ORD-000272,2022-02-02,C0917,P0247,0.0,0.0,649.17,False,False,zero quantity
+ORD-004233,2023-03-04,C9632,P0061,2.0,0.15,1304.97,False,False,customer_id not in customers
+ORD-002422,,C0166,P0427,4.0,0.05,5174.99,False,False,missing order_date
+ORD-004204,,C0106,P0490,1.0,0.1,20.89,False,False,missing order_date
+ORD-006186,2023-08-05,C0638,P8201,2.0,0.0,1559.68,False,False,product_id not in products
+ORD-011146,2024-06-05,C9451,P0063,4.0,0.05,1159.27,False,False,customer_id not in customers
+ORD-012146,2024-08-08,C0602,P8779,1.0,0.25,615.74,False,False,product_id not in products
+ORD-012881,,C0212,P0196,1.0,0.2,101.22,False,False,missing order_date
+ORD-004567,2023-03-27,C0450,P0228,,0.05,335.35,False,False,missing quantity
+ORD-010999,,C0581,P0214,2.0,0.0,654.62,False,False,missing order_date
+ORD-000055,,C0493,P0308,1.0,0.1,19.52,False,False,missing order_date
+ORD-004663,,C0712,P0172,5.0,0.15,473.92,False,False,missing order_date
+ORD-010790,,C0795,P0056,2.0,0.0,138.18,False,False,missing order_date
+ORD-012622,2024-09-08,C9903,P0235,4.0,0.25,1315.56,False,False,customer_id not in customers
+ORD-014013,,C0121,P0314,11.0,0.1,126.42,False,False,missing order_date
+ORD-006987,2023-10-12,C0043,P0347,0.0,0.05,1406.66,False,False,zero quantity
+ORD-004749,2023-04-09,C0330,P0294,,0.0,580.8,False,False,missing quantity
+ORD-004492,2023-03-23,C0776,P8367,3.0,0.1,350.08,False,False,product_id not in products
+ORD-001665,2022-07-08,C9433,P0037,3.0,0.15,369.32,False,False,customer_id not in customers
+ORD-000636,2022-03-16,C0637,P0266,,0.05,2913.93,False,False,missing quantity
+ORD-009359,,C0162,P0100,3.0,0.0,39.87,False,False,missing order_date
+ORD-011313,2024-06-15,C0587,P0401,100.0,0.0,313.6,False,False,quantity outlier (>50)
+ORD-011260,2024-06-12,C0524,P0310,0.0,0.2,41.36,False,False,zero quantity
+ORD-008816,2024-01-30,C9071,P0038,1.0,0.1,54.1,False,False,customer_id not in customers
+ORD-008156,2023-12-21,C9998,P0033,1.0,0.0,108.81,False,False,customer_id not in customers
+ORD-000203,2022-01-24,C0279,P0240,,0.0,435.44,False,False,missing quantity
+ORD-001637,2022-07-05,C9634,P0189,3.0,0.0,1414.47,False,False,customer_id not in customers
+ORD-007281,2023-11-05,C9508,P0249,1.0,0.0,73.19,False,False,customer_id not in customers
+ORD-005619,2023-06-15,C9916,P0490,1.0,0.0,23.21,False,False,customer_id not in customers
+ORD-006440,,C0856,P0260,4.0,0.05,1371.15,False,False,missing order_date
+ORD-011991,2024-07-29,C9140,P0302,9.0,0.0,115.92,False,False,customer_id not in customers
+ORD-011654,,C0952,P0035,12.0,0.0,77.52,False,False,missing order_date
+ORD-001586,2022-06-30,,P0263,9.0,0.05,76.27,False,False,missing customer_id
+ORD-005487,,C0641,P0160,2.0,0.05,513.34,False,False,missing order_date
+ORD-013036,2024-10-06,C0310,P0437,0.0,0.0,84.35,False,False,zero quantity

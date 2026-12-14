@@ -1,0 +1,491 @@
+product_id,product_name,category,subcategory,unit_cost,unit_price,price_or_cost_fixed
+P0362,Delta Pro Blender 485,Home Appliances,Kitchen,40.51,52.18,False
+P0074,Summit Plus Dress 380,Clothing,Women,32.91,53.35,False
+P0375,Nova Elite Jacket 502,Clothing,Men,21.27,35.31,False
+P0156,Aurora Classic Storage Box 954,Office Supplies,Storage Boxes,20.62,30.45,False
+P0105,Zenith Lite Heater 784,Home Appliances,Heating & Cooling,264.39,358.79,False
+P0395,Orbit Air Sofa 514,Furniture,Sofas,724.16,1199.18,False
+P0378,Kestrel Classic Laptop 719,Technology,Laptops,1041.46,1219.76,False
+P0125,Zenith Max Pen Pack 226,Office Supplies,Pens & Markers,5.07,7.24,False
+P0069,Aurora Lite Blender 890,Home Appliances,Kitchen,83.53,113.94,False
+P0451,Atlas Pro Smartphone 918,Technology,Phones,194.9,254.26,False
+P0010,Atlas Air Sofa 104,Furniture,Sofas,294.57,539.27,False
+P0195,Apex Max Chair 582,Furniture,Chairs,51.8,93.88,False
+P0407,Delta Lite Table 193,Furniture,Tables,216.72,335.82,False
+P0085,Vertex Plus Heater 871,Home Appliances,Heating & Cooling,363.0,485.32,False
+P0372,Zenith Elite Table 800,Furniture,Tables,171.29,293.28,False
+P0389,Apex Core Pen Pack 237,Office Supplies,Pens & Markers,1.84,2.95,False
+P0313,Aurora Core Label Roll 638,Office Supplies,Labels,12.09,16.98,False
+P0031,Delta Core Table 438,Furniture,Tables,271.92,454.1,False
+P0317,Lumina Pro Label Roll 943,Office Supplies,Labels,8.62,14.13,False
+P0409,Delta Max Label Roll 487,Office Supplies,Labels,2.6,4.48,False
+P0453,Pulse Classic Sneakers 894,Clothing,Footwear,105.78,176.56,False
+P0281,Lumina Lite Chair 963,Furniture,Chairs,141.39,230.54,False
+P0357,Apex Pro Chair 348,Furniture,Chairs,78.57,144.43,False
+P0077,Delta Plus Pen Pack 305,Office Supplies,Pens & Markers,3.28,5.82,False
+P0462,Lumina Classic Storage Box 244,Office Supplies,Storage Boxes,12.55,18.35,False
+P0221,Summit Elite Laptop 259,Technology,Laptops,428.65,508.84,False
+P0212,Atlas Core Accessory Kit 700,Technology,Accessories,15.69,20.69,False
+P0102,Lumina Plus Paper Ream 318,Office Supplies,Paper,5.89,10.36,False
+P0335,Nova Max Accessory Kit 371,Technology,Accessories,73.66,97.71,False
+P0476,Apex Air Storage Box 937,Office Supplies,Storage Boxes,30.93,44.99,False
+P0337,Summit Air Blender 682,Home Appliances,Kitchen,35.41,51.79,False
+P0441,Lumina Core Storage Box 902,Office Supplies,Storage Boxes,8.77,15.41,False
+P0174,Orbit Air Paper Ream 494,Office Supplies,Paper,14.55,24.11,False
+P0003,Apex Air Sneakers 642,Clothing,Unknown,55.33,103.86,False
+P0334,Summit Max Storage Box 196,Office Supplies,Unknown,5.13,8.75,False
+P0410,Nova Elite Paper Ream 679,Office Supplies,Paper,17.3,28.42,False
+P0071,Pulse Air Smartphone 958,Technology,Phones,274.16,307.73,False
+P0210,Vertex Classic Sneakers 810,Clothing,Footwear,62.89,118.26,True
+P0064,Pulse Elite Bookcase 818,Furniture,Bookcases,335.43,616.14,False
+P0385,Atlas Classic Dress 255,Clothing,Women,51.54,92.48,False
+P0094,Nova Max Jacket 852,Clothing,Men,14.0,23.3,False
+P0486,Apex Plus Paper Ream 936,Office Supplies,Paper,6.65,11.73,False
+P0186,Delta Elite Laptop 518,Technology,Laptops,661.91,765.28,False
+P0034,Delta Lite Blender 362,Home Appliances,Kitchen,177.22,234.13,False
+P0078,Aurora Elite Accessory Kit 788,Technology,Accessories,75.1,87.05,False
+P0001,Vertex Core Cabinet 971,Furniture,Storage Units,176.05,291.64,False
+P0012,Orbit Pro Sneakers 792,Clothing,Footwear,66.31,108.19,False
+P0416,Orbit Core Jacket 564,Clothing,Men,52.71,92.7,False
+P0023,Atlas Air Label Roll 226,Office Supplies,Labels,2.76,4.72,False
+P0073,Kestrel Elite Blender 616,Home Appliances,Kitchen,77.25,114.54,False
+P0183,Orbit Lite Tablet 390,Technology,Tablets,456.43,532.43,False
+P0132,Aurora Lite Pen Pack 356,Office Supplies,Pens & Markers,5.65,8.62,False
+P0411,Nova Max Jacket 283,Clothing,Men,35.71,72.43,False
+P0194,Pulse Pro Bookcase 264,Furniture,Bookcases,178.73,322.43,False
+P0056,Atlas Lite Cabinet 977,Furniture,Storage Units,40.31,69.09,False
+P0149,Summit Max Binder Set 875,Office Supplies,Binders,5.84,9.11,False
+P0019,Orbit Pro Laptop 703,Technology,Laptops,716.91,789.58,False
+P0205,Apex Classic Smartphone 843,Technology,Phones,466.48,592.19,False
+P0079,Pulse Elite Laptop 827,Technology,Laptops,425.39,484.26,False
+P0429,Kestrel Elite Pen Pack 365,Office Supplies,Pens & Markers,2.72,4.64,False
+P0263,Kestrel Classic Storage Box 455,Office Supplies,Storage Boxes,5.99,8.92,False
+P0324,Nova Max Paper Ream 663,Office Supplies,Paper,8.16,13.96,False
+P0484,Kestrel Lite Bookcase 712,Furniture,Bookcases,234.06,386.56,False
+P0080,Pulse Core Accessory Kit 696,Technology,Accessories,5.96,6.85,False
+P0040,Lumina Elite Smartphone 287,Technology,Phones,159.56,193.93,False
+P0452,Nova Plus Cabinet 448,Furniture,Storage Units,90.87,145.88,False
+P0047,Zenith Lite Dress 367,Clothing,Women,54.5,107.94,False
+P0239,Pulse Elite Sneakers 904,Clothing,Footwear,27.08,46.77,False
+P0392,Kestrel Pro Smartphone 376,Technology,Phones,669.56,779.84,False
+P0353,Lumina Elite Label Roll 295,Office Supplies,Unknown,2.71,3.89,False
+P0342,Orbit Pro Jacket 749,Clothing,Men,45.78,86.23,False
+P0278,Delta Core Table 844,Furniture,Tables,350.69,530.54,False
+P0291,Apex Plus Jacket 748,Clothing,Unknown,46.69,100.84,False
+P0318,Zenith Lite Storage Box 954,Office Supplies,Storage Boxes,36.29,57.98,False
+P0305,Aurora Air Chair 851,Furniture,Chairs,41.74,67.89,False
+P0269,Orbit Air Accessory Kit 674,Technology,Accessories,19.55,24.09,False
+P0070,Aurora Max Dress 610,Clothing,Women,21.21,38.54,False
+P0456,Aurora Lite Chair 441,Furniture,Chairs,207.03,316.14,False
+P0466,Kestrel Air Chair 283,Furniture,Chairs,47.74,73.79,False
+P0155,Aurora Elite Jacket 205,Clothing,Men,20.58,43.23,False
+P0083,Aurora Pro Chair 304,Furniture,Chairs,60.08,109.36,False
+P0478,Kestrel Air Sofa 344,Furniture,Sofas,448.66,726.27,False
+P0173,Nova Elite Pen Pack 564,Office Supplies,Pens & Markers,2.57,4.09,False
+P0322,Delta Lite Vacuum 884,Home Appliances,Cleaning,167.72,210.42,False
+P0091,Summit Core Blender 949,Home Appliances,Kitchen,124.94,169.75,False
+P0181,Kestrel Elite Dress 703,Clothing,Women,24.66,43.74,False
+P0415,Pulse Pro Sofa 722,Furniture,Sofas,502.95,757.27,False
+P0279,Nova Pro Smartphone 605,Technology,Phones,360.92,410.93,False
+P0382,Nova Elite Monitor 169,Technology,Monitors,241.17,274.13,False
+P0473,Lumina Core Accessory Kit 599,Technology,Accessories,30.63,36.29,False
+P0363,Zenith Classic Storage Box 274,Office Supplies,Storage Boxes,20.89,29.64,False
+P0325,Aurora Max Bookcase 646,Furniture,Bookcases,250.58,447.21,False
+P0432,Orbit Classic Heater 298,Home Appliances,Heating & Cooling,395.67,570.76,False
+P0348,Delta Pro Monitor 661,Technology,Monitors,141.4,185.93,False
+P0087,Pulse Plus Sneakers 860,Clothing,Footwear,43.83,95.0,False
+P0076,Summit Classic Tablet 963,Technology,Tablets,580.15,669.89,False
+P0439,Lumina Core Accessory Kit 585,Technology,Accessories,10.43,12.5,False
+P0016,Pulse Elite Heater 544,Home Appliances,Heating & Cooling,218.15,303.8,True
+P0250,Delta Classic Bookcase 719,Furniture,Bookcases,78.66,125.74,False
+P0434,Kestrel Air Heater 146,Home Appliances,Heating & Cooling,64.02,92.35,False
+P0020,Lumina Pro Paper Ream 484,Office Supplies,Unknown,12.24,18.76,False
+P0323,Aurora Core Pen Pack 819,Office Supplies,Pens & Markers,2.75,4.56,False
+P0333,Zenith Classic Accessory Kit 666,Technology,Accessories,64.97,86.93,False
+P0057,Apex Core Bookcase 863,Furniture,Bookcases,301.67,520.98,False
+P0302,Lumina Elite Storage Box 849,Office Supplies,Storage Boxes,7.4,12.88,False
+P0230,Summit Lite Label Roll 433,Office Supplies,Labels,13.8,23.24,False
+P0332,Zenith Classic Accessory Kit 327,Technology,Accessories,65.81,72.68,False
+P0133,Atlas Elite Monitor 465,Technology,Monitors,155.13,175.72,False
+P0138,Delta Air Table 383,Furniture,Tables,459.11,872.09,False
+P0424,Kestrel Lite Bookcase 876,Furniture,Bookcases,227.87,432.12,False
+P0336,Orbit Plus Cabinet 362,Furniture,Storage Units,189.19,325.43,False
+P0026,Vertex Max Monitor 528,Technology,Monitors,396.34,454.56,False
+P0465,Aurora Pro Tablet 208,Technology,Tablets,292.76,389.54,False
+P0282,Zenith Classic Blender 894,Home Appliances,Kitchen,116.92,158.2,False
+P0248,Kestrel Air Accessory Kit 969,Technology,Accessories,18.28,20.88,False
+P0238,Kestrel Core Blender 237,Home Appliances,Kitchen,211.85,282.4,False
+P0118,Lumina Pro Label Roll 498,Office Supplies,Labels,2.98,4.52,False
+P0043,Nova Lite Smartphone 526,Technology,Phones,254.87,286.53,False
+P0177,Pulse Lite Storage Box 195,Office Supplies,Storage Boxes,34.11,51.11,False
+P0321,Summit Max Binder Set 671,Office Supplies,Binders,3.31,5.1,False
+P0154,Kestrel Core Dress 565,Clothing,Women,11.19,24.28,False
+P0232,Lumina Elite Monitor 288,Technology,Monitors,235.28,286.81,False
+P0228,Atlas Lite Jacket 815,Clothing,Men,40.4,70.6,False
+P0418,Summit Plus Dress 150,Clothing,Women,15.96,28.16,False
+P0204,Kestrel Plus Sofa 630,Furniture,Sofas,789.79,1262.63,False
+P0127,Vertex Plus Paper Ream 866,Office Supplies,Paper,11.19,19.31,False
+P0330,Kestrel Pro Dress 843,Clothing,Women,14.1,29.53,False
+P0032,Aurora Lite Smartphone 213,Technology,Phones,265.22,319.43,False
+P0114,Delta Max Blender 124,Home Appliances,Kitchen,45.71,64.3,False
+P0471,Atlas Plus Sofa 329,Furniture,Sofas,292.75,521.71,False
+P0272,Delta Classic Monitor 391,Technology,Monitors,217.08,288.81,False
+P0141,Aurora Lite Binder Set 961,Office Supplies,Binders,7.97,11.42,False
+P0058,Kestrel Air Paper Ream 136,Office Supplies,Paper,4.99,7.87,False
+P0193,Apex Plus Laptop 620,Technology,Laptops,1185.76,1394.99,False
+P0025,Vertex Air Paper Ream 777,Office Supplies,Paper,18.47,32.98,False
+P0018,Kestrel Pro Blender 333,Home Appliances,Kitchen,182.72,251.08,False
+P0266,Lumina Classic Laptop 580,Technology,Laptops,792.52,1022.43,False
+P0067,Kestrel Plus Smartphone 568,Technology,Phones,346.49,459.01,False
+P0209,Pulse Classic Smartphone 448,Technology,Phones,683.15,811.59,False
+P0480,Delta Air Laptop 903,Technology,Laptops,550.24,658.35,False
+P0095,Zenith Air Label Roll 385,Office Supplies,Labels,5.45,8.76,False
+P0254,Orbit Max Smartphone 506,Technology,Phones,230.6,278.09,True
+P0267,Atlas Classic Label Roll 109,Office Supplies,Labels,5.18,8.29,False
+P0024,Delta Max Label Roll 310,Office Supplies,Labels,5.44,8.78,False
+P0223,Zenith Core Monitor 480,Technology,Monitors,189.28,252.93,False
+P0262,Pulse Max Sneakers 705,Clothing,Footwear,44.54,82.2,False
+P0427,Summit Pro Laptop 211,Technology,Laptops,1054.72,1361.84,False
+P0006,Apex Core Jacket 440,Clothing,Men,19.71,32.66,False
+P0117,Kestrel Air Vacuum 561,Home Appliances,Cleaning,274.57,353.81,False
+P0046,Atlas Core Binder Set 215,Office Supplies,Binders,3.56,5.91,False
+P0017,Lumina Core Jacket 467,Clothing,Men,10.49,21.46,False
+P0463,Summit Plus Dress 275,Clothing,Women,12.25,26.95,False
+P0358,Vertex Pro Jacket 451,Clothing,Unknown,25.39,53.46,False
+P0004,Nova Max Chair 305,Furniture,Chairs,150.84,259.71,False
+P0219,Orbit Core Sneakers 854,Clothing,Footwear,29.67,60.15,False
+P0406,Atlas Lite Binder Set 356,Office Supplies,Binders,6.2,8.78,False
+P0061,Atlas Elite Laptop 673,Technology,Laptops,572.39,767.63,False
+P0111,Pulse Pro Monitor 741,Technology,Monitors,225.69,289.82,False
+P0319,Pulse Lite Table 203,Furniture,Tables,146.5,247.72,False
+P0030,Nova Pro Pen Pack 661,Office Supplies,Pens & Markers,3.67,6.58,False
+P0438,Kestrel Pro Pen Pack 952,Office Supplies,Unknown,1.1,1.74,False
+P0472,Vertex Elite Monitor 501,Technology,Monitors,111.41,123.63,False
+P0027,Pulse Lite Blender 389,Home Appliances,Kitchen,105.76,155.42,False
+P0008,Nova Max Table 601,Furniture,Tables,175.22,277.87,False
+P0454,Pulse Max Chair 310,Furniture,Chairs,124.59,222.82,False
+P0109,Atlas Pro Vacuum 403,Home Appliances,Cleaning,277.1,372.07,False
+P0038,Zenith Max Blender 779,Home Appliances,Kitchen,42.42,60.11,False
+P0158,Summit Lite Pen Pack 629,Office Supplies,Pens & Markers,1.84,3.25,False
+P0490,Summit Classic Dress 545,Clothing,Women,11.98,23.21,False
+P0119,Zenith Lite Storage Box 874,Office Supplies,Storage Boxes,15.03,26.35,False
+P0115,Zenith Lite Bookcase 175,Furniture,Bookcases,224.13,416.41,False
+P0176,Nova Core Smartphone 729,Technology,Phones,282.89,339.71,False
+P0374,Kestrel Pro Accessory Kit 668,Technology,Accessories,20.86,24.74,False
+P0182,Summit Lite Heater 535,Home Appliances,Heating & Cooling,271.66,401.21,False
+P0145,Pulse Classic Paper Ream 656,Office Supplies,Paper,13.73,19.82,False
+P0370,Delta Pro Sneakers 140,Clothing,Footwear,31.21,58.49,False
+P0391,Atlas Max Vacuum 267,Home Appliances,Cleaning,260.59,358.47,False
+P0196,Apex Lite Dress 369,Clothing,Women,62.11,126.52,False
+P0405,Zenith Max Sofa 564,Furniture,Sofas,275.87,513.13,False
+P0276,Lumina Pro Binder Set 255,Office Supplies,Binders,3.67,5.14,False
+P0455,Kestrel Lite Vacuum 104,Home Appliances,Cleaning,45.04,63.03,False
+P0142,Pulse Plus Table 369,Furniture,Tables,82.59,139.65,False
+P0366,Apex Pro Accessory Kit 399,Technology,Accessories,21.25,24.86,False
+P0068,Delta Elite Blender 210,Home Appliances,Kitchen,235.49,335.86,False
+P0211,Summit Core Sofa 888,Furniture,Sofas,882.08,1356.22,False
+P0169,Summit Pro Sneakers 999,Clothing,Footwear,50.68,105.72,False
+P0474,Apex Elite Tablet 590,Technology,Tablets,372.15,418.11,False
+P0376,Delta Air Paper Ream 633,Office Supplies,Paper,12.13,21.55,False
+P0401,Vertex Core Bookcase 270,Furniture,Bookcases,95.49,156.8,False
+P0273,Vertex Air Storage Box 292,Office Supplies,Storage Boxes,13.81,22.14,True
+P0110,Lumina Lite Jacket 198,Clothing,Men,21.42,44.71,False
+P0249,Nova Elite Jacket 333,Clothing,Men,41.67,73.19,False
+P0146,Atlas Max Sneakers 474,Clothing,Footwear,29.94,62.15,False
+P0093,Vertex Core Blender 281,Home Appliances,Kitchen,42.92,63.7,False
+P0153,Aurora Plus Chair 630,Furniture,Chairs,56.32,88.88,False
+P0368,Lumina Core Paper Ream 987,Office Supplies,Paper,4.73,7.85,False
+P0468,Orbit Lite Bookcase 873,Furniture,Unknown,104.52,171.63,False
+P0084,Vertex Classic Laptop 249,Technology,Laptops,867.32,1141.42,False
+P0246,Atlas Core Cabinet 180,Furniture,Storage Units,80.78,144.2,False
+P0166,Orbit Pro Blender 230,Home Appliances,Kitchen,47.13,58.96,False
+P0164,Delta Lite Accessory Kit 593,Technology,Accessories,42.97,55.56,False
+P0200,Vertex Plus Monitor 134,Technology,Monitors,158.93,179.51,False
+P0229,Delta Pro Pen Pack 112,Office Supplies,Pens & Markers,1.7,2.4,False
+P0075,Vertex Core Bookcase 924,Furniture,Bookcases,79.21,125.34,False
+P0479,Nova Core Storage Box 493,Office Supplies,Storage Boxes,5.67,8.77,False
+P0359,Vertex Core Paper Ream 582,Office Supplies,Paper,5.59,9.96,False
+P0251,Atlas Elite Pen Pack 865,Office Supplies,Pens & Markers,6.95,10.65,False
+P0120,Delta Lite Blender 466,Home Appliances,Kitchen,150.47,214.73,False
+P0311,Nova Pro Blender 306,Home Appliances,Kitchen,75.25,104.8,True
+P0300,Vertex Pro Table 596,Furniture,Unknown,361.96,619.32,True
+P0256,Apex Lite Heater 368,Home Appliances,Heating & Cooling,105.01,146.2,False
+P0355,Summit Core Bookcase 738,Furniture,Bookcases,68.03,114.98,False
+P0400,Orbit Classic Blender 550,Home Appliances,Kitchen,44.06,62.51,False
+P0226,Zenith Air Blender 589,Home Appliances,Kitchen,145.92,214.71,False
+P0354,Aurora Pro Cabinet 888,Furniture,Storage Units,107.79,176.33,False
+P0235,Aurora Plus Monitor 933,Technology,Monitors,369.31,438.52,False
+P0383,Nova Elite Paper Ream 959,Office Supplies,Paper,4.34,7.79,False
+P0275,Atlas Classic Storage Box 817,Office Supplies,Storage Boxes,7.28,10.82,False
+P0037,Kestrel Lite Vacuum 197,Home Appliances,Cleaning,101.81,144.83,False
+P0197,Summit Pro Smartphone 841,Technology,Phones,295.99,390.46,False
+P0140,Lumina Classic Sofa 598,Furniture,Sofas,784.41,1424.94,False
+P0365,Apex Air Chair 776,Furniture,Chairs,97.28,162.04,False
+P0245,Nova Classic Storage Box 463,Office Supplies,Storage Boxes,31.31,51.83,False
+P0440,Nova Core Heater 259,Home Appliances,Heating & Cooling,134.4,197.55,False
+P0287,Pulse Plus Chair 584,Furniture,Chairs,71.3,114.09,False
+P0060,Lumina Elite Label Roll 945,Office Supplies,Labels,3.74,5.52,False
+P0112,Aurora Air Laptop 955,Technology,Laptops,711.5,820.98,False
+P0090,Pulse Pro Dress 113,Clothing,Women,18.67,37.19,False
+P0437,Lumina Pro Cabinet 216,Furniture,Storage Units,50.64,84.35,False
+P0007,Lumina Pro Binder Set 104,Office Supplies,Binders,4.27,7.21,False
+P0361,Pulse Core Pen Pack 737,Office Supplies,Pens & Markers,7.68,12.26,False
+P0347,Nova Max Sofa 444,Furniture,Sofas,825.52,1480.7,False
+P0339,Delta Lite Sofa 709,Furniture,Sofas,374.62,647.62,False
+P0159,Pulse Air Laptop 461,Technology,Laptops,476.72,605.16,False
+P0151,Nova Core Sneakers 467,Clothing,Footwear,107.54,194.3,False
+P0178,Summit Pro Table 893,Furniture,Tables,348.12,627.25,False
+P0394,Atlas Core Laptop 804,Technology,Laptops,701.36,820.5,False
+P0185,Summit Lite Smartphone 632,Technology,Phones,184.69,246.74,False
+P0450,Lumina Pro Chair 896,Furniture,Chairs,53.26,91.11,False
+P0011,Delta Elite Laptop 114,Technology,Laptops,1278.46,1597.24,False
+P0381,Nova Air Monitor 888,Technology,Monitors,107.52,129.66,True
+P0104,Pulse Core Sneakers 674,Clothing,Footwear,87.26,173.55,False
+P0082,Pulse Lite Blender 125,Home Appliances,Kitchen,93.71,131.8,False
+P0039,Lumina Core Pen Pack 736,Office Supplies,Pens & Markers,2.38,3.92,False
+P0315,Zenith Plus Smartphone 771,Technology,Phones,349.71,397.8,False
+P0168,Vertex Max Laptop 629,Technology,Laptops,419.84,483.66,False
+P0470,Atlas Lite Heater 566,Home Appliances,Heating & Cooling,86.05,126.89,False
+P0297,Delta Lite Table 228,Furniture,Tables,152.71,262.5,False
+P0475,Vertex Elite Table 718,Furniture,Tables,542.34,975.89,False
+P0199,Nova Core Jacket 549,Clothing,Men,43.5,89.16,False
+P0298,Pulse Elite Bookcase 924,Furniture,Bookcases,161.31,274.58,False
+P0417,Summit Pro Chair 350,Furniture,Chairs,43.32,66.86,False
+P0147,Delta Classic Cabinet 237,Furniture,Storage Units,149.85,284.4,False
+P0393,Delta Plus Jacket 875,Clothing,Men,24.7,52.26,False
+P0148,Apex Air Cabinet 472,Furniture,Storage Units,157.15,291.66,False
+P0448,Apex Core Tablet 998,Technology,Tablets,575.38,745.8,False
+P0288,Lumina Max Bookcase 744,Furniture,Bookcases,95.39,165.31,False
+P0124,Vertex Max Heater 405,Home Appliances,Heating & Cooling,76.39,106.0,False
+P0369,Nova Plus Paper Ream 612,Office Supplies,Paper,2.57,3.61,False
+P0097,Zenith Max Table 430,Furniture,Tables,593.76,1006.13,False
+P0144,Zenith Air Heater 887,Home Appliances,Unknown,176.31,244.73,False
+P0240,Pulse Pro Bookcase 507,Furniture,Bookcases,70.32,108.86,False
+P0443,Pulse Pro Vacuum 313,Home Appliances,Cleaning,110.1,149.12,False
+P0098,Aurora Classic Storage Box 602,Office Supplies,Storage Boxes,13.51,21.19,False
+P0408,Aurora Elite Tablet 187,Technology,Tablets,208.77,268.64,False
+P0123,Nova Plus Label Roll 239,Office Supplies,Labels,3.47,5.29,False
+P0184,Kestrel Classic Storage Box 293,Office Supplies,Storage Boxes,8.84,13.28,False
+P0203,Apex Classic Laptop 898,Technology,Laptops,656.18,850.88,False
+P0247,Atlas Max Bookcase 989,Furniture,Bookcases,132.07,216.39,False
+P0306,Summit Elite Smartphone 894,Technology,Phones,197.02,249.03,False
+P0299,Orbit Pro Sneakers 805,Clothing,Footwear,62.58,115.46,False
+P0352,Lumina Lite Tablet 215,Technology,Tablets,391.99,527.94,False
+P0387,Summit Classic Heater 720,Home Appliances,Heating & Cooling,147.71,189.47,False
+P0396,Delta Air Heater 837,Home Appliances,Heating & Cooling,164.22,245.37,False
+P0285,Orbit Air Sneakers 889,Clothing,Footwear,77.51,163.53,False
+P0126,Summit Air Monitor 650,Technology,Monitors,216.92,281.03,False
+P0303,Pulse Max Cabinet 170,Furniture,Storage Units,69.95,111.3,False
+P0224,Summit Classic Label Roll 602,Office Supplies,Labels,2.22,3.77,False
+P0419,Aurora Elite Smartphone 137,Technology,Phones,157.78,184.58,False
+P0220,Vertex Plus Laptop 334,Technology,Laptops,810.32,991.75,False
+P0130,Orbit Lite Accessory Kit 285,Technology,Accessories,8.15,9.92,False
+P0421,Apex Air Jacket 282,Clothing,Men,19.94,35.96,False
+P0290,Orbit Elite Bookcase 153,Furniture,Bookcases,151.92,266.71,False
+P0445,Lumina Air Chair 741,Furniture,Chairs,54.31,89.11,False
+P0377,Aurora Plus Sneakers 527,Clothing,Footwear,20.81,40.8,False
+P0292,Nova Classic Chair 698,Furniture,Chairs,60.32,103.23,False
+P0356,Orbit Plus Smartphone 801,Technology,Phones,479.04,561.09,False
+P0295,Nova Core Blender 193,Home Appliances,Kitchen,242.2,357.61,False
+P0397,Delta Pro Cabinet 633,Furniture,Storage Units,42.73,69.25,False
+P0341,Lumina Air Vacuum 526,Home Appliances,Cleaning,46.53,66.65,False
+P0113,Delta Air Monitor 762,Technology,Monitors,331.8,375.86,False
+P0180,Pulse Air Sneakers 334,Clothing,Footwear,28.65,49.03,False
+P0308,Orbit Core Dress 884,Clothing,Women,11.13,21.69,False
+P0433,Atlas Lite Smartphone 855,Technology,Phones,173.18,218.91,False
+P0488,Atlas Classic Laptop 499,Technology,Laptops,684.73,872.74,False
+P0482,Delta Core Paper Ream 217,Office Supplies,Paper,8.47,13.17,False
+P0423,Zenith Lite Vacuum 886,Home Appliances,Cleaning,42.08,54.73,False
+P0234,Atlas Max Vacuum 685,Home Appliances,Cleaning,60.04,88.38,False
+P0312,Apex Pro Laptop 684,Technology,Laptops,437.65,569.25,False
+P0165,Orbit Max Label Roll 762,Office Supplies,Labels,4.29,7.44,False
+P0137,Kestrel Max Pen Pack 104,Office Supplies,Pens & Markers,3.15,5.22,False
+P0198,Summit Classic Sofa 828,Furniture,Sofas,442.15,794.95,False
+P0259,Zenith Pro Binder Set 779,Office Supplies,Binders,11.25,16.36,False
+P0233,Kestrel Elite Table 473,Furniture,Tables,197.91,347.56,False
+P0116,Pulse Lite Accessory Kit 688,Technology,Accessories,10.65,12.01,False
+P0121,Vertex Classic Jacket 721,Clothing,Men,13.69,24.84,False
+P0350,Atlas Plus Binder Set 599,Office Supplies,Binders,5.01,8.25,False
+P0225,Vertex Air Monitor 327,Technology,Monitors,151.38,199.31,False
+P0403,Apex Lite Vacuum 284,Home Appliances,Cleaning,102.4,137.25,False
+P0398,Zenith Plus Tablet 631,Technology,Tablets,156.6,187.6,False
+P0128,Lumina Plus Heater 522,Home Appliances,Heating & Cooling,140.43,204.35,False
+P0286,Delta Pro Jacket 303,Clothing,Men,59.87,103.84,False
+P0412,Kestrel Classic Blender 416,Home Appliances,Kitchen,246.22,328.8,False
+P0108,Zenith Elite Accessory Kit 626,Technology,Accessories,31.39,39.8,False
+P0371,Vertex Elite Monitor 601,Technology,Monitors,188.56,245.61,False
+P0326,Lumina Elite Dress 663,Clothing,Women,12.21,23.02,False
+P0134,Apex Classic Laptop 734,Technology,Laptops,693.12,814.93,False
+P0045,Summit Pro Pen Pack 983,Office Supplies,Pens & Markers,6.44,11.53,False
+P0461,Summit Lite Smartphone 311,Technology,Phones,370.87,474.53,False
+P0066,Apex Classic Label Roll 725,Office Supplies,Labels,9.94,16.09,False
+P0284,Kestrel Pro Dress 224,Clothing,Women,58.28,110.74,False
+P0086,Atlas Lite Pen Pack 730,Office Supplies,Pens & Markers,1.23,1.83,False
+P0243,Pulse Classic Cabinet 452,Furniture,Storage Units,144.11,249.61,False
+P0187,Kestrel Classic Table 367,Furniture,Tables,440.53,731.14,False
+P0384,Zenith Elite Sneakers 523,Clothing,Footwear,20.59,38.53,False
+P0160,Atlas Core Vacuum 718,Home Appliances,Cleaning,206.43,270.18,False
+P0013,Orbit Elite Laptop 419,Technology,Laptops,1307.64,1566.71,False
+P0036,Zenith Classic Laptop 468,Technology,Unknown,412.19,507.04,False
+P0029,Pulse Plus Accessory Kit 466,Technology,Accessories,47.37,57.81,False
+P0171,Atlas Max Label Roll 324,Office Supplies,Labels,9.01,13.95,False
+P0143,Apex Lite Heater 119,Home Appliances,Heating & Cooling,148.77,207.18,True
+P0399,Pulse Air Paper Ream 628,Office Supplies,Paper,3.17,5.3,False
+P0343,Zenith Classic Vacuum 636,Home Appliances,Cleaning,111.74,148.4,False
+P0222,Apex Core Blender 728,Home Appliances,Kitchen,187.81,236.21,False
+P0096,Nova Classic Binder Set 105,Office Supplies,Binders,8.81,13.87,False
+P0052,Pulse Core Binder Set 972,Office Supplies,Binders,5.69,10.02,False
+P0241,Zenith Plus Laptop 933,Technology,Laptops,437.38,589.35,False
+P0485,Kestrel Elite Monitor 606,Technology,Monitors,257.43,345.36,False
+P0379,Nova Plus Cabinet 768,Furniture,Storage Units,133.66,234.3,False
+P0179,Pulse Air Label Roll 479,Office Supplies,Labels,2.44,3.87,False
+P0042,Kestrel Max Sofa 215,Furniture,Sofas,246.74,388.71,False
+P0422,Summit Max Accessory Kit 566,Technology,Accessories,12.41,13.93,False
+P0207,Orbit Core Monitor 513,Technology,Monitors,359.62,481.95,False
+P0283,Atlas Max Cabinet 296,Furniture,Storage Units,126.76,201.84,False
+P0255,Atlas Pro Smartphone 126,Technology,Phones,433.48,575.42,False
+P0413,Vertex Max Vacuum 220,Home Appliances,Cleaning,55.54,77.35,True
+P0005,Atlas Max Cabinet 423,Furniture,Storage Units,55.13,90.32,False
+P0257,Aurora Air Paper Ream 416,Office Supplies,Paper,3.9,6.32,False
+P0449,Vertex Plus Tablet 637,Technology,Tablets,573.64,691.78,True
+P0101,Nova Air Monitor 656,Technology,Monitors,108.53,146.01,False
+P0227,Pulse Elite Jacket 503,Clothing,Men,14.72,28.24,False
+P0430,Lumina Max Storage Box 729,Office Supplies,Storage Boxes,26.74,40.74,False
+P0214,Aurora Plus Table 919,Furniture,Tables,173.0,327.31,False
+P0172,Nova Max Heater 738,Home Appliances,Heating & Cooling,85.85,111.51,False
+P0099,Lumina Lite Heater 902,Home Appliances,Heating & Cooling,68.11,95.23,False
+P0293,Zenith Pro Laptop 695,Technology,Laptops,1107.1,1335.1,True
+P0216,Vertex Lite Blender 508,Home Appliances,Kitchen,153.58,204.91,False
+P0062,Atlas Elite Heater 833,Home Appliances,Heating & Cooling,71.75,105.24,False
+P0048,Delta Plus Paper Ream 785,Office Supplies,Paper,5.37,8.44,False
+P0033,Atlas Max Heater 192,Home Appliances,Heating & Cooling,75.11,108.81,False
+P0268,Summit Plus Vacuum 915,Home Appliances,Cleaning,139.43,206.63,False
+P0328,Summit Plus Pen Pack 676,Office Supplies,Pens & Markers,1.1,1.64,False
+P0201,Pulse Plus Heater 729,Home Appliances,Heating & Cooling,94.3,129.73,False
+P0447,Delta Elite Pen Pack 826,Office Supplies,Pens & Markers,6.67,10.02,False
+P0028,Atlas Plus Smartphone 723,Technology,Phones,267.06,300.52,False
+P0425,Apex Classic Cabinet 582,Furniture,Storage Units,174.64,297.18,False
+P0231,Nova Classic Bookcase 342,Furniture,Bookcases,184.05,330.85,False
+P0261,Pulse Core Pen Pack 238,Office Supplies,Pens & Markers,4.81,6.88,False
+P0289,Pulse Lite Heater 359,Home Appliances,Heating & Cooling,395.11,591.7,False
+P0163,Delta Lite Monitor 776,Technology,Monitors,200.59,233.34,False
+P0426,Lumina Air Accessory Kit 637,Technology,Accessories,21.84,25.74,False
+P0139,Aurora Elite Blender 998,Home Appliances,Kitchen,110.17,162.22,False
+P0063,Aurora Plus Chair 102,Furniture,Chairs,166.52,305.07,False
+P0136,Delta Max Bookcase 679,Furniture,Bookcases,230.5,431.5,False
+P0129,Nova Max Sneakers 288,Clothing,Footwear,30.79,55.93,False
+P0477,Lumina Lite Paper Ream 911,Office Supplies,Paper,4.18,6.47,False
+P0009,Nova Air Blender 748,Home Appliances,Kitchen,98.91,142.32,False
+P0327,Lumina Air Dress 882,Clothing,Women,32.35,56.53,False
+P0464,Lumina Core Monitor 151,Technology,Monitors,208.1,274.3,False
+P0065,Atlas Max Laptop 941,Technology,Laptops,1304.14,1475.94,False
+P0301,Vertex Core Storage Box 294,Office Supplies,Storage Boxes,9.94,14.42,False
+P0015,Vertex Classic Smartphone 566,Technology,Phones,151.07,167.63,False
+P0157,Pulse Max Heater 485,Home Appliances,Heating & Cooling,87.33,121.62,True
+P0041,Atlas Classic Tablet 955,Technology,Tablets,309.4,356.92,False
+P0380,Aurora Plus Monitor 983,Technology,Monitors,446.13,600.16,False
+P0469,Nova Lite Heater 932,Home Appliances,Heating & Cooling,141.56,191.68,False
+P0404,Pulse Max Heater 502,Home Appliances,Heating & Cooling,302.44,421.3,False
+P0217,Apex Max Pen Pack 587,Office Supplies,Pens & Markers,4.04,6.72,False
+P0280,Vertex Core Tablet 480,Technology,Tablets,552.94,631.37,False
+P0435,Aurora Plus Cabinet 111,Furniture,Storage Units,136.65,237.9,False
+P0431,Delta Core Storage Box 604,Office Supplies,Storage Boxes,34.53,49.65,False
+P0338,Apex Elite Sneakers 911,Clothing,Footwear,60.07,118.27,False
+P0237,Delta Max Table 584,Furniture,Tables,567.48,1056.17,False
+P0208,Nova Air Pen Pack 618,Office Supplies,Pens & Markers,5.27,9.31,False
+P0213,Apex Classic Dress 169,Clothing,Women,17.38,36.02,False
+P0296,Aurora Pro Pen Pack 161,Office Supplies,Pens & Markers,6.29,9.48,False
+P0458,Aurora Plus Pen Pack 428,Office Supplies,Pens & Markers,4.6,6.66,False
+P0252,Kestrel Max Label Roll 288,Office Supplies,Labels,7.97,13.89,False
+P0489,Orbit Plus Label Roll 797,Office Supplies,Labels,14.6,23.12,False
+P0487,Aurora Pro Monitor 875,Technology,Monitors,358.72,399.86,False
+P0304,Vertex Classic Label Roll 654,Office Supplies,Labels,9.24,14.98,False
+P0351,Orbit Plus Cabinet 348,Furniture,Storage Units,174.03,279.0,False
+P0270,Nova Air Table 948,Furniture,Tables,269.08,483.0,False
+P0202,Lumina Plus Smartphone 770,Technology,Phones,326.68,406.93,False
+P0162,Orbit Max Accessory Kit 291,Technology,Accessories,10.41,12.57,False
+P0044,Summit Core Dress 285,Clothing,Women,63.18,116.44,False
+P0218,Summit Classic Table 287,Furniture,Tables,425.63,642.61,False
+P0402,Zenith Max Cabinet 574,Furniture,Storage Units,58.15,103.9,False
+P0191,Vertex Elite Pen Pack 892,Office Supplies,Pens & Markers,7.1,12.35,False
+P0310,Apex Lite Paper Ream 144,Office Supplies,Paper,2.86,4.7,False
+P0260,Atlas Core Bookcase 991,Furniture,Bookcases,203.87,360.83,False
+P0106,Aurora Plus Table 140,Furniture,Tables,289.28,533.0,False
+P0054,Zenith Plus Accessory Kit 663,Technology,Accessories,50.98,57.58,False
+P0390,Atlas Elite Storage Box 288,Office Supplies,Storage Boxes,6.04,9.48,False
+P0002,Aurora Lite Smartphone 583,Technology,Phones,249.1,302.1,False
+P0442,Zenith Classic Heater 678,Home Appliances,Heating & Cooling,134.62,179.31,False
+P0483,Lumina Lite Label Roll 941,Office Supplies,Labels,4.01,6.47,False
+P0050,Atlas Elite Binder Set 779,Office Supplies,Binders,24.66,43.98,False
+P0420,Aurora Classic Smartphone 439,Technology,Phones,201.92,241.22,False
+P0081,Aurora Classic Label Roll 998,Office Supplies,Labels,6.29,11.1,False
+P0206,Lumina Elite Heater 935,Home Appliances,Heating & Cooling,161.86,209.95,False
+P0035,Vertex Classic Label Roll 575,Office Supplies,Labels,3.69,6.46,False
+P0264,Apex Core Table 415,Furniture,Tables,194.52,349.58,False
+P0428,Apex Core Storage Box 841,Office Supplies,Storage Boxes,28.94,50.88,False
+P0367,Kestrel Plus Sneakers 489,Clothing,Footwear,21.18,41.7,False
+P0092,Summit Plus Accessory Kit 894,Technology,Accessories,9.43,12.07,False
+P0340,Delta Air Paper Ream 180,Office Supplies,Paper,2.85,4.83,False
+P0053,Apex Core Table 428,Furniture,Tables,87.61,164.21,False
+P0346,Atlas Lite Vacuum 327,Home Appliances,Cleaning,62.26,85.05,False
+P0265,Nova Classic Bookcase 110,Furniture,Bookcases,91.14,166.96,False
+P0242,Atlas Elite Smartphone 366,Technology,Phones,168.13,202.76,True
+P0014,Pulse Classic Tablet 271,Technology,Tablets,539.93,672.07,False
+P0316,Atlas Pro Chair 469,Furniture,Chairs,60.19,106.17,False
+P0089,Kestrel Air Label Roll 907,Office Supplies,Labels,5.94,8.75,False
+P0388,Summit Plus Binder Set 336,Office Supplies,Binders,3.35,5.96,False
+P0274,Nova Classic Blender 213,Home Appliances,Kitchen,230.75,314.43,False
+P0167,Nova Pro Binder Set 686,Office Supplies,Binders,10.07,18.1,False
+P0329,Pulse Classic Label Roll 468,Office Supplies,Labels,5.0,7.83,False
+P0135,Lumina Core Laptop 561,Technology,Laptops,635.29,736.3,False
+P0307,Delta Lite Pen Pack 774,Office Supplies,Pens & Markers,1.88,2.68,False
+P0481,Lumina Plus Sneakers 277,Clothing,Footwear,28.46,50.01,False
+P0320,Kestrel Plus Heater 297,Home Appliances,Heating & Cooling,118.71,155.05,False
+P0244,Lumina Plus Smartphone 690,Technology,Phones,494.52,621.97,False
+P0055,Orbit Lite Label Roll 570,Office Supplies,Labels,2.26,3.92,False
+P0364,Delta Classic Laptop 154,Technology,Laptops,572.78,650.07,False
+P0051,Nova Pro Label Roll 111,Office Supplies,Labels,2.17,3.65,False
+P0457,Apex Classic Chair 123,Furniture,Chairs,112.28,180.03,False
+P0175,Orbit Air Smartphone 946,Technology,Phones,434.49,584.71,False
+P0446,Summit Air Binder Set 291,Office Supplies,Binders,9.96,15.59,False
+P0190,Nova Elite Vacuum 672,Home Appliances,Cleaning,61.18,90.51,False
+P0188,Summit Elite Vacuum 726,Home Appliances,Cleaning,42.93,55.4,False
+P0170,Apex Plus Pen Pack 559,Office Supplies,Pens & Markers,1.23,1.92,False
+P0059,Apex Classic Paper Ream 620,Office Supplies,Paper,2.31,4.13,False
+P0049,Pulse Lite Sneakers 543,Clothing,Footwear,21.33,40.97,False
+P0345,Nova Pro Binder Set 789,Office Supplies,Binders,6.56,9.64,False
+P0236,Orbit Air Accessory Kit 976,Technology,Accessories,24.87,28.23,False
+P0253,Delta Plus Blender 777,Home Appliances,Kitchen,35.38,50.99,False
+P0022,Apex Pro Sneakers 149,Clothing,Footwear,55.05,97.01,False
+P0314,Vertex Pro Storage Box 475,Office Supplies,Storage Boxes,7.25,12.77,False
+P0460,Vertex Max Chair 261,Furniture,Chairs,58.18,94.79,False
+P0161,Atlas Max Laptop 335,Technology,Laptops,565.37,758.23,False
+P0277,Zenith Max Monitor 204,Technology,Monitors,200.41,258.99,False
+P0444,Lumina Lite Pen Pack 252,Office Supplies,Pens & Markers,1.81,2.9,False
+P0192,Aurora Lite Binder Set 865,Office Supplies,Binders,4.86,6.9,False
+P0386,Nova Max Blender 126,Home Appliances,Kitchen,82.97,124.0,False
+P0294,Delta Max Vacuum 480,Home Appliances,Cleaning,97.03,145.2,False
+P0414,Zenith Classic Jacket 112,Clothing,Men,26.0,44.38,False
+P0344,Summit Max Monitor 434,Technology,Monitors,476.02,610.87,False
+P0258,Atlas Max Accessory Kit 234,Technology,Accessories,28.04,35.12,False
+P0309,Vertex Elite Storage Box 519,Office Supplies,Storage Boxes,5.23,9.1,False
+P0150,Nova Max Label Roll 679,Office Supplies,Labels,3.43,5.63,False
+P0131,Zenith Core Storage Box 760,Office Supplies,Storage Boxes,11.3,16.91,False
+P0152,Orbit Lite Tablet 370,Technology,Tablets,324.67,381.19,False
+P0360,Delta Plus Laptop 308,Technology,Laptops,903.93,1020.51,False
+P0100,Orbit Max Storage Box 633,Office Supplies,Storage Boxes,8.03,13.29,False
+P0373,Orbit Classic Bookcase 931,Furniture,Bookcases,170.9,257.84,False
+P0088,Orbit Classic Label Roll 809,Office Supplies,Labels,4.29,7.33,False
+P0459,Vertex Elite Accessory Kit 891,Technology,Accessories,67.19,88.94,False
+P0331,Summit Pro Accessory Kit 630,Technology,Accessories,65.1,74.89,False
+P0215,Pulse Pro Bookcase 817,Furniture,Bookcases,285.01,461.87,False
+P0467,Aurora Core Storage Box 731,Office Supplies,Storage Boxes,34.56,61.48,False
+P0122,Kestrel Air Tablet 941,Technology,Tablets,291.15,331.0,False
+P0021,Pulse Pro Dress 708,Clothing,Unknown,55.29,100.84,False
+P0189,Orbit Air Tablet 665,Technology,Tablets,363.88,471.49,False
+P0072,Nova Max Storage Box 848,Office Supplies,Storage Boxes,5.87,10.05,False
+P0107,Kestrel Lite Pen Pack 495,Office Supplies,Pens & Markers,4.28,6.59,False
+P0271,Apex Air Bookcase 740,Furniture,Bookcases,68.11,116.21,False
+P0349,Kestrel Air Chair 892,Furniture,Chairs,85.71,157.77,False
+P0436,Vertex Lite Pen Pack 415,Office Supplies,Pens & Markers,7.19,10.35,False
+P0103,Lumina Classic Pen Pack 323,Office Supplies,Pens & Markers,2.99,4.26,False

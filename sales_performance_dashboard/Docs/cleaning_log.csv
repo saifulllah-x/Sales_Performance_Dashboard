@@ -1,0 +1,24 @@
+table,issue,rows_affected,action
+customers,missing customer_name,10,filled with 'Unknown'
+customers,gender variants or missing,66,standardised to Male/Female/Unknown
+customers,gender variants or missing,26,standardised to Male/Female/Unknown
+customers,missing / impossible age,35,"set to missing (NaN), not guessed"
+customers,country spelling variants,52,mapped to one name
+customers,duplicate customer rows,15,dropped
+products,category spelling / case variants,22,standardised
+products,missing subcategory,12,filled with 'Unknown'
+products,duplicate product rows,10,dropped
+products,missing unit_cost,8,estimated = price / category median markup
+products,unit_price below unit_cost,5,price re-estimated = cost x category median markup
+sales,exact duplicate rows,60,dropped
+sales,dates in mixed formats,219,converted to YYYY-MM-DD
+sales,lower-case / messy customer_id,45,upper-cased
+sales,missing discount,160,filled with 0 and flagged (discount_missing)
+sales,missing order_date,70,moved to sales_rejected.csv
+sales,missing customer_id,30,moved to sales_rejected.csv
+sales,customer_id not in customers,119,moved to sales_rejected.csv
+sales,product_id not in products,43,moved to sales_rejected.csv
+sales,missing quantity,34,moved to sales_rejected.csv
+sales,zero quantity,39,moved to sales_rejected.csv
+sales,quantity outlier (>50),9,moved to sales_rejected.csv
+sales,missing or wrong total_sale,339,recomputed from quantity x price x (1 - discount)
